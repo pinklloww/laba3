@@ -1,0 +1,14 @@
+{
+  "name": "lab-ci",           
+  "version": "1.0.0",         
+  "type": "module",           
+  "scripts": {                
+    "test": "vitest run",
+    "lint": "eslint *.js",   
+    "build": "echo 'Build completed'"
+  },
+  "devDependencies": {        
+    "vitest": "^2.0.0",
+    "eslint": "^9.0.0"
+  }
+}
